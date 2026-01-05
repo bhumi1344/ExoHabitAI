@@ -1,0 +1,65 @@
+Dataset loaded: (39119, 92)
+Class distribution:
+habitability
+0    38824
+1      295
+Name: count, dtype: int64
+
+Logistic Regression Results
+----------------------------------------
+Accuracy : 0.8572341513292433
+Precision: 0.04199134199134199
+Recall   : 0.8220338983050848
+F1 Score : 0.07990115321252059
+ROC-AUC  : 0.8763814159581782
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       1.00      0.86      0.92     15530
+           1       0.04      0.82      0.08       118
+
+    accuracy                           0.86     15648
+   macro avg       0.52      0.84      0.50     15648
+weighted avg       0.99      0.86      0.92     15648
+
+
+Random Forest Results
+----------------------------------------
+Accuracy : 0.9140465235173824
+Precision: 0.07247386759581882
+Recall   : 0.8813559322033898
+F1 Score : 0.1339343206696716
+ROC-AUC  : 0.9712800266297051
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       1.00      0.91      0.95     15530
+           1       0.07      0.88      0.13       118
+
+    accuracy                           0.91     15648
+   macro avg       0.54      0.90      0.54     15648
+weighted avg       0.99      0.91      0.95     15648
+
+
+XGBoost Results
+----------------------------------------
+Accuracy : 0.9936094069529653
+Precision: 0.5529411764705883
+Recall   : 0.7966101694915254
+F1 Score : 0.6527777777777778
+ROC-AUC  : 0.9943567398255972
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00     15530
+           1       0.55      0.80      0.65       118
+
+    accuracy                           0.99     15648
+   macro avg       0.78      0.90      0.82     15648
+weighted avg       1.00      0.99      0.99     15648
